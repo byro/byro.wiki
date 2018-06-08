@@ -10,11 +10,11 @@ Der effektive Mitgliedssaldo ergibt sich aus Eingehend - Ausgehend für alle Bei
 
 Die regelmäßigen automatischen Beitragsbuchungen werden dargestellt als
 
-    Beitragskonto an "nichts", x EUR, zugeordnet zu Mitglied y
+    x EUR von Beitragskonto nach "nichts", zugeordnet zu Mitglied y
 
 Ein eingehender Mitgliedsbeitrag auf dem Bankkonto können verbucht werden als
 
-    "nichts" an Beitragskonto, x EUR, zugeordnet zu Mitglied y
+    x EUR von "nichts" nach Beitragskonto, zugeordnet zu Mitglied y
 
 Die Summe der Ausgehend-Einträge im Mitgliedskonto entspricht den Beiträgen die gezahlt werden sollten. Die Summe der Eingehend-Einträge im Mitgliedskonto entspricht den Beiträgen die erhalten wurden.
 

@@ -29,3 +29,7 @@ Prerequisites:
 In the end there should be full visibility into which members have been invited through which channel and which invitations have been successfully received (or at least sent), with feedback on invalid or outdated data.
 
 Optional, requires online byro: Allow members to mark whether they're attending (secret link, mostly applicable to e-mail)
+
+In step 3, there could be an iMIP extension (RFC 6047): Include event invitation with email. This would provide attendance status, and delivery confirmation.
+
+With iMIP support the whole mechanism can be extend for general event invitations, not just members meetings.

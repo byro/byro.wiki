@@ -2,3 +2,4 @@
 - letter generator (possibly even print/send service integration)
 - JVerein importer
 - Membership statistics reporting (website and via mail to the board)
+- Membership meeting assistant: handling invitations (based on payment status or not), and exports a list of invited members.

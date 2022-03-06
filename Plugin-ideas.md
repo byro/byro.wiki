@@ -1,0 +1,1 @@
+- byro-schleuder, just like [byro-mailman](https://github.com/byro/byro-mailman)
